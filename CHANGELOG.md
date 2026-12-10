@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.1.8 (2026-12-10)
+
+### Bug Fixes
+
+- Harden address validation, session diagnostics and history metadata (#11)
+  ([#11](https://github.com/aserper/grubhub-mcp/pull/11),
+  [`e7f8619`](https://github.com/aserper/grubhub-mcp/commit/e7f86199a55f16f77d7bcae0826a19ab149390fe))
+
+
 ## v1.1.7 (2026-10-09)
 
 ### Bug Fixes
